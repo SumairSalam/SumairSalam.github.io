@@ -73,6 +73,10 @@ section.block{padding:84px 0;border-top:1px solid var(--line)}
 .sub{color:var(--soft);max-width:40em;margin-bottom:44px}
 
 .feature{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;padding:40px 0;border-top:1px solid var(--line)}
+.shots{grid-column:1/-1;display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+.shots figure{margin:0}.shots a{display:block}
+.shots img{display:block;width:100%;height:auto;border-radius:4px}
+.shots figcaption{color:var(--soft);font-size:15px;margin-top:12px}
 .feature h3{font-size:31px;margin-bottom:12px}
 .feature p{color:var(--soft);max-width:36em}
 .feature p+p{margin-top:12px}
@@ -116,6 +120,7 @@ footer{padding:26px 0;color:var(--soft);font-size:15px}
 @media (max-width:900px){
   .hero,.feature,.two{grid-template-columns:1fr}
   .hero{gap:48px;padding:48px 0 64px}
+  .shots{grid-template-columns:1fr}
   .feature{gap:30px}.two{gap:28px}
   .more{grid-template-columns:1fr;gap:32px}
   section.block{padding:60px 0}
@@ -188,6 +193,10 @@ footer{padding:26px 0;color:var(--soft);font-size:15px}
           <div class="bar"><div><span>Language model alone</span><b>74%</b></div><div class="track"><i style="--v:74%"></i></div></div>
           <div class="bar after"><div><span>With my rules and checks</span><b>100%</b></div><div class="track"><i style="--v:100%"></i></div></div>
           <small>Tested on 19 letters that I made up for testing. Real letters can be harder.</small>
+        </div>
+        <div class="shots">
+          <figure><a href="letter-helper-deadline.png"><img src="letter-helper-deadline.png" width="1360" height="749" loading="lazy" alt="Screenshot: the app shows the deadline 8 January 2027, the fee of 93 euros and the file number from an invented letter"></a><figcaption>Fixed rules find the deadline, the amount and the file number in an invented letter.</figcaption></figure>
+          <figure><a href="letter-helper-reply.png"><img src="letter-helper-reply.png" width="1360" height="600" loading="lazy" alt="Screenshot: a table with each German sentence of a reply next to its English meaning"></a><figcaption>Each German sentence is shown with its English meaning. The small local model still makes language mistakes (“Flatspartnerin” should be “Mitbewohnerin”), so a person must check every reply.</figcaption></figure>
         </div>
       </article>
 
