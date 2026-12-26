@@ -39,7 +39,10 @@ p{margin:0}
 /* hero */
 .hero{display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center;padding:72px 0 88px}
 .hero h1{font-size:clamp(46px,7vw,82px);letter-spacing:-.01em}
-.hero .lead{font:400 clamp(21px,2.3vw,27px)/1.35 var(--head);margin:18px 0 20px;max-width:23em}
+.who{display:flex;align-items:center;gap:28px}
+.photo{flex:none;width:clamp(112px,12vw,152px);background:var(--paper);border-radius:3px;overflow:hidden}
+.photo img{display:block;width:100%;height:auto;mix-blend-mode:multiply}
+.hero .lead{font:400 clamp(21px,2.3vw,27px)/1.35 var(--head);margin:28px 0 20px;max-width:23em}
 .hl{background:linear-gradient(var(--mark),var(--mark)) 0 88%/100% .42em no-repeat;padding:0 .08em}
 .lead .hl{color:#fff;background-image:linear-gradient(#ffd84d73,#ffd84d73)}
 .hero .intro{color:var(--soft);max-width:33em}
@@ -144,7 +147,10 @@ footer{padding:26px 0;color:var(--soft);font-size:15px}
 <main id="main">
   <div class="wrap hero">
     <div>
-      <h1>Sumair Salam</h1>
+      <div class="who">
+        <div class="photo"><img src="sumair-salam.jpg" width="480" height="600" alt="Portrait of Sumair Salam"></div>
+        <h1>Sumair Salam</h1>
+      </div>
       <p class="lead">I build AI tools with language models, and I <span class="hl">measure how often they are right</span>.</p>
       <p class="intro">I am a Master’s student in Natural Language Processing at Universität Trier and a former AI Engineer. I am looking for a working student job in AI or data.</p>
       <div class="actions">
